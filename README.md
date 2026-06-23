@@ -2,6 +2,8 @@
 
 Computer Science student at the University of North Georgia focused on applied AI, full-stack development, and practical tools that help people work better.
 
+[LinkedIn](https://www.linkedin.com/in/jevene/) · [Recolm](https://recolm.com)
+
 I lead AI research work at UNG and build client-facing products through JV Digital. My recent work includes Recolm, a production marketplace platform with seller workflows, listing search, payments, admin moderation, authentication, and live deployment.
 
 ## Current focus
@@ -15,7 +17,9 @@ I lead AI research work at UNG and build client-facing products through JV Digit
 
 ### Recolm
 
-Production marketplace platform built with Next.js, TypeScript, Prisma, Neon PostgreSQL, Clerk, Stripe, and Tailwind CSS. Includes seller onboarding, listing search, payments, webhooks, admin moderation, role-based access, and deployment workflows.
+Production marketplace platform built with Next.js, TypeScript, Prisma, Neon PostgreSQL, Clerk, Stripe, and Tailwind CSS.
+
+Includes seller onboarding, listing search, payments, Stripe webhooks, admin moderation, role-based access, listing review workflows, and production deployment.
 
 Live site: https://recolm.com
 
@@ -23,11 +27,15 @@ Live site: https://recolm.com
 
 Machine learning pipeline that analyzes job postings, extracts technical skills, and predicts short-term skill demand trends using time-series features and gradient boosting.
 
+Built with Python, FastAPI, scikit-learn, Docker, pytest, and an interactive dashboard.
+
 Repo: https://github.com/medistopia/job-skill-forecaster
 
 ### Auto Research Agent
 
 Autonomous research pipeline using Python, FastAPI, sentence-transformers, SQLite, and the Claude API for paper ingestion, semantic search, structured extraction, and research workflow automation.
+
+Designed for reproducibility, modularity, and practical research use.
 
 ## Tools I work with
 
